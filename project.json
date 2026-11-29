@@ -378,5 +378,6 @@
   "debrief": {
     "prompt_file": "templates/debrief.md",
     "ask_on_clean": true
-  }
+  },
+  "artifacts_repo": "deeeed/farmslot-artifacts"
 }
