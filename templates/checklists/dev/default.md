@@ -1,5 +1,6 @@
 ---
 platforms: [mobile, ios, android, web]
+postRunDebrief: true
 ---
 
 # Change EchoBridge
