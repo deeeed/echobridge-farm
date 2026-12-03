@@ -1,5 +1,6 @@
 ---
 platforms: [mobile, ios, android, web]
+postRunDebrief: true
 ---
 
 # Prove EchoBridge runtime smoke
