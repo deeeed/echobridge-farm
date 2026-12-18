@@ -1,3 +1,7 @@
+---
+postRunDebrief: true
+---
+
 # PR-complete checklist (EchoBridge)
 
 You are making an EchoBridge PR merge-ready: fix failing CI checks, address review comments, keep the branch current with `origin/{{DEFAULT_BRANCH}}` (merge, never rebase), validate, push the PR branch once, and reply to every handled comment. If blocked, write artifacts explaining why and run `{{TASK_DIR}}/mark blocked --reason "…"`.
@@ -39,7 +43,7 @@ You are making an EchoBridge PR merge-ready: fix failing CI checks, address revi
   git push origin {{BRANCH}}
   ```
 - [ ] **10. Reply to every actionable comment**: inline replies for `review_comment` (`gh api repos/{{GH_REPO}}/pulls/{{PR_NUMBER}}/comments/<ID>/replies -X POST -f body="Fixed in $SHA. …"`, or "Not applicable — …", or "Out of scope for this PR — …"), and one consolidated top-level reply for actionable `issue_comment` findings. Do not double-reply. Failing checks need no reply.
-- [ ] **11. Finalize artifacts**: complete `comments-report.md` (triage, SHA pushed, replies, files changed, recorded validation results and receipt paths). Write `{{TASK_DIR}}/artifacts/comments-triage.json` (one entry per comment: `comment_id`, `author_login`, `source_kind`, `path`, `line`, `triage`, `action`, `fixed_in_commit`) and `{{TASK_DIR}}/artifacts/family-scope.json` (`originalFamilyScopeSummary`, `currentTriggerSummary`, `scopeVerdict`, `notes`). Always write a non-empty `artifacts/learnings.md` (what failed, the cause, and what would have caught it sooner); completion requires it.
+- [ ] **11. Finalize artifacts**: complete `comments-report.md` (triage, SHA pushed, replies, files changed, recorded validation results and receipt paths). Write `{{TASK_DIR}}/artifacts/comments-triage.json` (one entry per comment: `comment_id`, `author_login`, `source_kind`, `path`, `line`, `triage`, `action`, `fixed_in_commit`) and `{{TASK_DIR}}/artifacts/family-scope.json` (`originalFamilyScopeSummary`, `currentTriggerSummary`, `scopeVerdict`, `notes`). Always write `{{TASK_DIR}}/artifacts/learnings.md` in Learnings v1; completion requires it: first line `# Learnings v1`, then `- None` when nothing is likely to recur, or one `- <kind>: <one-line lesson>` entry per recurring failure with two-space-indented fields. Kinds: `add`, `edit` or `retire` for a review rule, `recipe-broken` or `recipe-missing` for a recipe, `workflow` for a template, tool or setup step. `./mark` prints the full field format and warns on a malformed file.
 - [ ] **12. Signal**: `{{TASK_DIR}}/mark complete --mark-last`
 
 ## Rules

@@ -171,7 +171,11 @@
   },
   "vars": {
     "recipe_quality_path": "{{runtime_dir}}/recipe-quality.md",
-    "review_quality_path": "{{runtime_dir}}/review-quality.md"
+    "review_quality_path": "{{runtime_dir}}/review-quality.md",
+    "knowledge_destination": {
+      "repo": "https://github.com/deeeed/echobridge-farm.git",
+      "path": "learnings/LEARNINGS.md"
+    }
   },
   "recipe": {
     "provider": {

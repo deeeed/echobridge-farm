@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Enable the post-run debrief and the Learnings v1 artifact on pr-complete, and route curated learnings to `learnings/LEARNINGS.md` through `vars.knowledge_destination`.
+
 - Forbid pr-complete workers from re-pinning the human-review hashes in `scripts/audit-open-source-readiness.py`; a fix that needs one is recorded and marked blocked.
 
 - Add a pr-complete worker template, so a PR can be made merge-ready through a pr-complete run: fix failing CI checks with the toolchain each workflow pins, address review comments, merge the default branch and push once.
