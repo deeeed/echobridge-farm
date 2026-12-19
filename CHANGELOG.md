@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Add a fix-bug checklist and select it for fix-bug runs: reproduce before editing, fix the root cause, repeat the same proof, then run the recorded CI check.
+
 - Enable the post-run debrief and the Learnings v1 artifact on pr-complete, and route curated learnings to `learnings/LEARNINGS.md` through `vars.knowledge_destination`.
 
 - Forbid pr-complete workers from re-pinning the human-review hashes in `scripts/audit-open-source-readiness.py`; a fix that needs one is recorded and marked blocked.

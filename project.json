@@ -157,6 +157,12 @@
       },
       {
         "when": {
+          "flow": "fix-bug"
+        },
+        "templateId": "fix-bug/default"
+      },
+      {
+        "when": {
           "flow": "qa"
         },
         "templateId": "qa/smoke"
